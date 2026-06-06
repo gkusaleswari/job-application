@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentConnect | Job Application Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="portal-container">
+        <header class="portal-header">
+            <div class="badge">Careers</div>
+            <h1>Join Our Engineering Team</h1>
+            <p>Submit your details below to apply for the Open Cloud Engineer position.</p>
+        </header>
+
+        <form id="applicationForm" class="application-form">
+            <div class="form-grid">
+                
+                <div class="input-group">
+                    <label for="fullName">Full Name <span class="required">*</span></label>
+                    <input type="text" id="fullName" placeholder="Alex Morgan" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" placeholder="alex@company.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="phoneNumber">Phone Number <span class="required">*</span></label>
+                    <input type="tel" id="phoneNumber" placeholder="+1 (555) 000-0000" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="qualification">Highest Qualification</label>
+                    <input type="text" id="qualification" placeholder="B.Tech / M.S. Computer Science">
+                </div>
+
+                <div class="input-group full-width">
+                    <label for="experience">Years of Experience</label>
+                    <input type="number" id="experience" min="0" max="50" placeholder="2">
+                </div>
+
+                <div class="input-group full-width">
+                    <label for="skills">Core Skills <span class="hint">(Comma separated)</span></label>
+                    <input type="text" id="skills" placeholder="AWS, Node.js, Linux, Nginx">
+                </div>
+
+                <div class="input-group full-width">
+                    <label for="coverLetter">Brief Cover Letter</label>
+                    <textarea id="coverLetter" rows="4" placeholder="Tell us why you are a great fit..."></textarea>
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn" class="submit-btn">
+                <span>Submit Application</span>
+                <div class="spinner hidden" id="btnSpinner"></div>
+            </button>
+        </form>
+
+        <div id="statusMessage" class="status-message hidden"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
